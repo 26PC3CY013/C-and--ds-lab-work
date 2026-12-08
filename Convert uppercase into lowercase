@@ -1,0 +1,11 @@
+#include<stdio.h>
+#include<conio.h>
+main()
+{
+char up;
+clrscr();
+printf("enter any upper case alphabet character:");
+scanf("%c",&up);
+printf("lower case alphabet character is %c",up+32);
+getch();
+}
