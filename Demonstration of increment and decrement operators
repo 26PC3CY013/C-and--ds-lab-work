@@ -1,0 +1,18 @@
+#include<stdio.h>
+
+int main()
+{
+    int a = 5, b = 5;
+
+    printf("Original value of a = %d\n", a);
+    printf("Pre-increment = %d\n", ++a);
+    printf("Post-increment = %d\n", a++);
+    printf("Final value of a = %d\n", a);
+
+    printf("\nOriginal value of b = %d\n", b);
+    printf("Pre-decrement = %d\n", --b);
+    printf("Post-decrement = %d\n", b--);
+    printf("Final value of b = %d\n", b);
+
+    return 0;
+}
